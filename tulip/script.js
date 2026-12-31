@@ -1,0 +1,4 @@
+const petalBox=document.getElementById('petals');
+function makePetals(){petalBox.innerHTML='';for(let i=0;i<42;i++){const p=document.createElement('i');p.className='petal';p.style.setProperty('--left',Math.random()*100+'%');p.style.setProperty('--dur',(5+Math.random()*8)+'s');p.style.setProperty('--delay',(-Math.random()*12)+'s');p.style.setProperty('--rot',Math.random()*360+'deg');p.style.setProperty('--drift',(Math.random()*180-90)+'px');p.style.width=(5+Math.random()*7)+'px';p.style.height=(8+Math.random()*9)+'px';petalBox.appendChild(p)}}
+function replay(){document.getElementById('scene').classList.remove('play');void document.getElementById('scene').offsetWidth;document.getElementById('scene').classList.add('play');makePetals();const e=document.getElementById('ending');e.style.animation='none';void e.offsetWidth;e.style.animation='';}
+makePetals();document.getElementById('replay').addEventListener('click',replay);

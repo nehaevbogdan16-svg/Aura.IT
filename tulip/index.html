@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050405">
+<title>Для тебя</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="scene" id="scene">
+  <div class="glow"></div>
+  <div class="petals" aria-hidden="true" id="petals"></div>
+  <section class="bouquet-wrap" aria-label="Букет розовых тюльпанов">
+    <div class="bouquet" id="bouquet">
+      <svg viewBox="0 0 420 610" role="img" aria-label="Букет розовых тюльпанов">
+        <defs>
+          <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b99b78"/><stop offset=".45" stop-color="#e0c49b"/><stop offset="1" stop-color="#80664f"/></linearGradient>
+          <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd0d0"/><stop offset=".5" stop-color="#e97891"/><stop offset="1" stop-color="#a83e60"/></linearGradient>
+          <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#78975a"/><stop offset="1" stop-color="#173d2b"/></linearGradient>
+          <g id="tulip">
+            <path d="M0 10 Q-8 92 -3 190" fill="none" stroke="#31583a" stroke-width="5"/>
+            <path d="M-3 145 Q-49 94 -38 58 Q-8 78 -3 145" fill="url(#leaf)"/>
+            <path d="M-1 170 Q42 109 40 77 Q7 96 -1 170" fill="url(#leaf)"/>
+            <path d="M-25 16 Q-39 -8 -29 -39 Q-14 -59 0 -39 Q15 -62 30 -39 Q43 -7 25 17 Q0 37 -25 16Z" fill="url(#pink)" stroke="#b94f6a" stroke-width="2"/>
+            <path d="M0 -39 Q-4 -5 0 24" fill="none" stroke="#ffe0df" stroke-width="3" opacity=".65"/>
+          </g>
+        </defs>
+        <g class="stems">
+          <path d="M210 530 Q160 350 88 125 M210 530 Q175 320 145 75 M210 530 Q200 300 205 45 M210 530 Q235 310 270 70 M210 530 Q280 340 330 130 M210 530 Q130 360 45 205 M210 530 Q300 350 375 210" fill="none" stroke="#34583a" stroke-width="7"/>
+        </g>
+        <g class="flowers">
+          <use href="#tulip" transform="translate(88 145) rotate(-23) scale(.9)"/>
+          <use href="#tulip" transform="translate(145 95) rotate(-12) scale(1.05)"/>
+          <use href="#tulip" transform="translate(205 66) scale(1.12)"/>
+          <use href="#tulip" transform="translate(270 95) rotate(12) scale(1.04)"/>
+          <use href="#tulip" transform="translate(330 145) rotate(23) scale(.92)"/>
+          <use href="#tulip" transform="translate(45 220) rotate(-35) scale(.82)"/>
+          <use href="#tulip" transform="translate(375 220) rotate(35) scale(.82)"/>
+          <use href="#tulip" transform="translate(130 235) rotate(-12) scale(.96)"/>
+          <use href="#tulip" transform="translate(210 215) scale(1.02)"/>
+          <use href="#tulip" transform="translate(290 235) rotate(12) scale(.96)"/>
+          <use href="#tulip" transform="translate(175 330) rotate(-8) scale(.88)"/>
+          <use href="#tulip" transform="translate(250 330) rotate(8) scale(.88)"/>
+        </g>
+        <path class="wrap-back" d="M45 265 Q210 350 375 265 L285 525 Q210 570 135 525Z" fill="url(#paper)" stroke="#e4cba7" stroke-width="4"/>
+        <path d="M67 286 Q210 385 353 286 M92 310 Q210 395 328 310" fill="none" stroke="#f3dfc1" stroke-width="3" opacity=".6"/>
+        <path d="M45 265 Q210 350 375 265 L285 525 Q210 570 135 525Z" fill="none" stroke="#725b49" stroke-width="3"/>
+        <path d="M150 495 Q210 520 270 495 L253 560 Q210 580 167 560Z" fill="#b68e70"/>
+        <g class="bow">
+          <path d="M205 510 C135 440 90 475 155 520 C178 534 195 525 205 510Z" fill="#c97883" stroke="#8f4b58" stroke-width="4"/>
+          <path d="M215 510 C285 440 330 475 265 520 C242 534 225 525 215 510Z" fill="#d58a94" stroke="#8f4b58" stroke-width="4"/>
+          <path d="M205 515 Q155 585 150 596 Q188 585 220 522Z" fill="#c97883" stroke="#8f4b58" stroke-width="3"/>
+          <path d="M215 515 Q260 580 280 594 Q275 555 220 522Z" fill="#d58a94" stroke="#8f4b58" stroke-width="3"/>
+          <ellipse cx="210" cy="511" rx="17" ry="13" fill="#e4a0a5" stroke="#8f4b58" stroke-width="3"/>
+        </g>
+      </svg>
+    </div>
+  </section>
+  <section class="ending" id="ending">
+    <div class="tiktok-mark"><span class="note">♪</span><strong>TikTok</strong></div>
+    <div class="search"><span class="glass"></span><span id="handle">@hallicolak.dev</span><b>♪</b></div>
+  </section>
+  <div class="signature">a little something for you</div>
+  <button class="replay" id="replay" aria-label="Повторить анимацию">↻</button>
+</main>
+<script src="script.js"></script>
+</body></html>
